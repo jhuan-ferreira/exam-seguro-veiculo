@@ -39,6 +39,12 @@ A tela de relatorio fica na raiz da API:
 http://localhost:5000
 ```
 
+A documentacao Swagger/OpenAPI fica em:
+
+```text
+http://localhost:5000/swagger
+```
+
 O banco SQLite sera criado automaticamente como `seguro-veiculos.db`.
 
 ## Endpoints
