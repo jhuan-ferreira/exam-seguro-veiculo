@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relatorio de Seguros</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="header">
+      <p class="eyebrow">Seguro de Veiculos</p>
+      <h1>Medias aritmeticas dos seguros</h1>
+      <button id="refresh" type="button">Atualizar relatorio</button>
+    </section>
+
+    <section class="metrics" aria-live="polite">
+      <article class="metric">
+        <span>Quantidade</span>
+        <strong id="quantidadeSeguros">0</strong>
+      </article>
+      <article class="metric">
+        <span>Valor medio do veiculo</span>
+        <strong id="mediaValorVeiculo">R$ 0,00</strong>
+      </article>
+      <article class="metric">
+        <span>Taxa media de risco</span>
+        <strong id="mediaTaxaRisco">0,00%</strong>
+      </article>
+      <article class="metric">
+        <span>Premio medio de risco</span>
+        <strong id="mediaPremioRisco">R$ 0,00</strong>
+      </article>
+      <article class="metric">
+        <span>Premio puro medio</span>
+        <strong id="mediaPremioPuro">R$ 0,00</strong>
+      </article>
+      <article class="metric">
+        <span>Premio comercial medio</span>
+        <strong id="mediaPremioComercial">R$ 0,00</strong>
+      </article>
+    </section>
+
+    <p id="status" class="status"></p>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

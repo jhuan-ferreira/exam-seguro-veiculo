@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\SeguroVeiculos.Application\SeguroVeiculos.Application.csproj" />
+    <ProjectReference Include="..\SeguroVeiculos.Infrastructure\SeguroVeiculos.Infrastructure.csproj" />
+    <ProjectReference Include="..\SeguroVeiculos.Domain\SeguroVeiculos.Domain.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

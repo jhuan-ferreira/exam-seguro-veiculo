@@ -1,0 +1,16 @@
+{
+  "segurados": [
+    {
+      "id": 1,
+      "nome": "Maria Silva",
+      "cpf": "123.456.789-00",
+      "idade": 35
+    },
+    {
+      "id": 2,
+      "nome": "Joao Santos",
+      "cpf": "987.654.321-00",
+      "idade": 42
+    }
+  ]
+}
