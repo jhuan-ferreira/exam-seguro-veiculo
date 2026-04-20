@@ -1,4 +1,4 @@
-namespace SeguroVeiculos.Application.Reports;
+namespace SeguroVeiculos.Application.Reports.Response;
 
 public sealed record RelatorioMediasSegurosResponse(
     int QuantidadeSeguros,

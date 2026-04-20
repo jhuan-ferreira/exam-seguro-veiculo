@@ -1,3 +1,5 @@
+using SeguroVeiculos.Domain.ValueObjects;
+
 namespace SeguroVeiculos.Domain.Services;
 
 public sealed class CalculadoraSeguro

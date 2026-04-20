@@ -2,6 +2,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using SeguroVeiculos.Application.Abstractions;
 using SeguroVeiculos.Infrastructure.Persistence;
+using SeguroVeiculos.Infrastructure.Repository;
 
 namespace SeguroVeiculos.Infrastructure;
 

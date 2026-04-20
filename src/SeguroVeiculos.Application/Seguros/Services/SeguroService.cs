@@ -1,9 +1,12 @@
 using SeguroVeiculos.Application.Abstractions;
-using SeguroVeiculos.Application.Reports;
+using SeguroVeiculos.Application.Reports.Response;
+using SeguroVeiculos.Application.Seguros.Mapper;
+using SeguroVeiculos.Application.Seguros.Requests;
+using SeguroVeiculos.Application.Seguros.Responses;
 using SeguroVeiculos.Domain.Entities;
 using SeguroVeiculos.Domain.Services;
 
-namespace SeguroVeiculos.Application.Seguros;
+namespace SeguroVeiculos.Application.Seguros.Services;
 
 public sealed class SeguroService
 {

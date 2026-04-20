@@ -1,4 +1,4 @@
-using SeguroVeiculos.Domain.Services;
+using SeguroVeiculos.Domain.ValueObjects;
 
 namespace SeguroVeiculos.Domain.Entities;
 

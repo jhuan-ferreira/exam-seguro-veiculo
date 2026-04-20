@@ -1,4 +1,4 @@
-using SeguroVeiculos.Application.Seguros;
+using SeguroVeiculos.Application.Seguros.Services;
 using SeguroVeiculos.Domain.Services;
 using SeguroVeiculos.Infrastructure;
 using SeguroVeiculos.Infrastructure.Persistence;

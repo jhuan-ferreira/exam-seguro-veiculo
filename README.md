@@ -4,7 +4,7 @@ Projeto do exame pratico para calculo e registro de seguro de veiculos.
 
 ## Ambiente de implantacao
 
-O projeto foi preparado para implantacao no Azure App Services, usando ASP.NET Core 8 e SQLite para o banco relacional do ambiente de exame. Em producao, a string `ConnectionStrings:DefaultConnection` pode ser trocada por um banco gerenciado, como Azure SQL.
+O projeto foi preparado para implantacao no Azure App Services, usando ASP.NET Core 8 e SQLite para o banco relacional do ambiente de exame. Em producao, a string `ConnectionStrings:DefaultConnection` pode ser trocada por um banco gerenciado, como Microsoft SQL Server.
 
 ## Arquitetura
 
@@ -25,13 +25,6 @@ O projeto foi preparado para implantacao no Azure App Services, usando ASP.NET C
 
 Os valores monetarios do calculo sao truncados em duas casas para reproduzir o exemplo do enunciado: `257,50 * 1,05 = 270,37`.
 
-## Como executar
-
-```powershell
-dotnet restore
-dotnet test
-dotnet run --project src\SeguroVeiculos.Api
-```
 
 A tela de relatorio fica na raiz da API:
 

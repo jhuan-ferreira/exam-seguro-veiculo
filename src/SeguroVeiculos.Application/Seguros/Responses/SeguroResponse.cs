@@ -1,4 +1,4 @@
-namespace SeguroVeiculos.Application.Seguros;
+namespace SeguroVeiculos.Application.Seguros.Responses;
 
 public sealed record SeguroResponse(
     Guid Id,

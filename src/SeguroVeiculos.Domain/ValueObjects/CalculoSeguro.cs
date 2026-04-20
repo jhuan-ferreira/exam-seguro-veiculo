@@ -1,4 +1,4 @@
-namespace SeguroVeiculos.Domain.Services;
+namespace SeguroVeiculos.Domain.ValueObjects;
 
 public sealed record CalculoSeguro(
     decimal TaxaRisco,

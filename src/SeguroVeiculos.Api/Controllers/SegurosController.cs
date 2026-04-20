@@ -1,5 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
-using SeguroVeiculos.Application.Seguros;
+using SeguroVeiculos.Application.Seguros.Requests;
+using SeguroVeiculos.Application.Seguros.Responses;
+using SeguroVeiculos.Application.Seguros.Services;
 
 namespace SeguroVeiculos.Api.Controllers;
 

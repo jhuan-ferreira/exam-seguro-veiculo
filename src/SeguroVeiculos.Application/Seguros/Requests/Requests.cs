@@ -1,4 +1,4 @@
-namespace SeguroVeiculos.Application.Seguros;
+namespace SeguroVeiculos.Application.Seguros.Requests;
 
 public sealed record CriarSeguroRequest(
     decimal ValorVeiculo,

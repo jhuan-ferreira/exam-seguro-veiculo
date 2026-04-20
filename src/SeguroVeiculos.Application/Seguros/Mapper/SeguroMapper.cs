@@ -1,6 +1,7 @@
+using SeguroVeiculos.Application.Seguros.Responses;
 using SeguroVeiculos.Domain.Entities;
 
-namespace SeguroVeiculos.Application.Seguros;
+namespace SeguroVeiculos.Application.Seguros.Mapper;
 
 public static class SeguroMapper
 {

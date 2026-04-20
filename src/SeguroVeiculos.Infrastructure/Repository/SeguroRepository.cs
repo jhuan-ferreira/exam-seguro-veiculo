@@ -1,8 +1,9 @@
 using Dapper;
 using SeguroVeiculos.Application.Abstractions;
 using SeguroVeiculos.Domain.Entities;
+using SeguroVeiculos.Infrastructure.Persistence;
 
-namespace SeguroVeiculos.Infrastructure.Persistence;
+namespace SeguroVeiculos.Infrastructure.Repository;
 
 public sealed class SeguroRepository : ISeguroRepository
 {
