@@ -11,7 +11,7 @@ O projeto foi preparado para implantacao no Azure App Services, usando ASP.NET C
 - `SeguroVeiculos.Domain`: entidades e calculadora do seguro.
 - `SeguroVeiculos.Application`: casos de uso, DTOs, relatorio e contrato de repositorio.
 - `SeguroVeiculos.Infrastructure`: persistencia relacional com EF Core e SQLite.
-- `SeguroVeiculos.Api`: API HTTP e tela web simplista de relatorio.
+- `SeguroVeiculos.Api`: API HTTP com controllers ASP.NET Core convencionais e tela web simplista de relatorio.
 - `SeguroVeiculos.Tests`: testes automatizados do calculo.
 
 ## Calculo
