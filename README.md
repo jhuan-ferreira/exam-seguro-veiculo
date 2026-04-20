@@ -10,7 +10,7 @@ O projeto foi preparado para implantacao no Azure App Services, usando ASP.NET C
 
 - `SeguroVeiculos.Domain`: entidades e calculadora do seguro.
 - `SeguroVeiculos.Application`: casos de uso, DTOs, relatorio e contrato de repositorio.
-- `SeguroVeiculos.Infrastructure`: persistencia relacional com EF Core e SQLite.
+- `SeguroVeiculos.Infrastructure`: persistencia relacional com Dapper e SQLite.
 - `SeguroVeiculos.Api`: API HTTP com controllers ASP.NET Core convencionais e tela web simplista de relatorio.
 - `SeguroVeiculos.Tests`: testes automatizados do calculo.
 
@@ -45,7 +45,7 @@ A documentacao Swagger/OpenAPI fica em:
 http://localhost:5000/swagger
 ```
 
-O banco SQLite sera criado automaticamente como `seguro-veiculos.db`.
+O banco SQLite e as tabelas serao criados automaticamente como `seguro-veiculos.db`.
 
 ## Endpoints
 

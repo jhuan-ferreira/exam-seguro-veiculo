@@ -30,4 +30,29 @@ public sealed class Seguro
         PremioPuro = calculo.PremioPuro;
         PremioComercial = calculo.PremioComercial;
     }
+
+    public static Seguro Rehydrate(
+        Guid id,
+        Veiculo veiculo,
+        Segurado segurado,
+        decimal taxaRisco,
+        decimal premioRisco,
+        decimal premioPuro,
+        decimal premioComercial,
+        DateTime criadoEmUtc)
+    {
+        return new Seguro
+        {
+            Id = id,
+            Veiculo = veiculo,
+            VeiculoId = veiculo.Id,
+            Segurado = segurado,
+            SeguradoId = segurado.Id,
+            TaxaRisco = taxaRisco,
+            PremioRisco = premioRisco,
+            PremioPuro = premioPuro,
+            PremioComercial = premioComercial,
+            CriadoEmUtc = criadoEmUtc
+        };
+    }
 }

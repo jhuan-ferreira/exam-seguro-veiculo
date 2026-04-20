@@ -25,4 +25,14 @@ public sealed class Veiculo
         Valor = valor;
         MarcaModelo = marcaModelo.Trim();
     }
+
+    public static Veiculo Rehydrate(Guid id, decimal valor, string marcaModelo)
+    {
+        var veiculo = new Veiculo(valor, marcaModelo)
+        {
+            Id = id
+        };
+
+        return veiculo;
+    }
 }

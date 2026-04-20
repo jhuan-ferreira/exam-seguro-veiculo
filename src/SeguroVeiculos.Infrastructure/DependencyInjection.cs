@@ -1,4 +1,3 @@
-using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using SeguroVeiculos.Application.Abstractions;
@@ -13,7 +12,8 @@ public static class DependencyInjection
         var connectionString = configuration.GetConnectionString("DefaultConnection")
             ?? "Data Source=seguro-veiculos.db";
 
-        services.AddDbContext<SeguroDbContext>(options => options.UseSqlite(connectionString));
+        services.AddSingleton(new SqliteConnectionFactory(connectionString));
+        services.AddSingleton<DatabaseInitializer>();
         services.AddScoped<ISeguroRepository, SeguroRepository>();
 
         return services;

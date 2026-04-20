@@ -32,4 +32,14 @@ public sealed class Segurado
         Cpf = cpf.Trim();
         Idade = idade;
     }
+
+    public static Segurado Rehydrate(Guid id, string nome, string cpf, int idade)
+    {
+        var segurado = new Segurado(nome, cpf, idade)
+        {
+            Id = id
+        };
+
+        return segurado;
+    }
 }
